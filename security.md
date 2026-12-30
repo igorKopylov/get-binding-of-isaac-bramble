@@ -190,4 +190,4 @@ Use the button in the Quick Start section.
 
 ---
 
-*The Binding of Isaac: Rebirth · Updated 2026-12-29 · Shared under the MIT License*
+*The Binding of Isaac: Rebirth · Updated 2026-12-30 · Shared under the MIT License*
